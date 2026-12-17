@@ -2,7 +2,7 @@
 
 **1st-Year B.Tech CSE Student @ Bennett University** | **Core Member (Tech Department), IoT & Robotics Club**
 
-I build at the intersection of **software engineering, embedded systems, IoT, and robotics**—from zero-dependency Python web apps to custom quadcopter drones, Raspberry Pi control centers, and autonomous robotic vehicles.
+I build at the intersection of **software engineering, computer vision, embedded systems, IoT, and robotics**—from zero-dependency Python web apps to custom quadcopter drones, Raspberry Pi control centers, and autonomous/gesture-controlled robotic vehicles.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering, Bennett University *(Joined Aug 2026)*
 - 🤖 **Club:** Core Member – Tech Department, IoT & Robotics Club *(Qualified Sep–Oct 2026)*
@@ -14,8 +14,8 @@ I build at the intersection of **software engineering, embedded systems, IoT, an
 
 ### 🛠 Tech Stack & Platforms
 
-**Languages:** `Python` · `C` · `C++` · `Java` · `HTML` · `CSS`  
-**Hardware & Embedded:** `Raspberry Pi 4` · `ESP32` · `Radiolink CrossFlight` · `F500 Drone Frame`
+**Languages & Vision:** `Python` · `C` · `C++` · `Java` · `HTML` · `CSS` · `MediaPipe` · `Computer Vision`  
+**Hardware & Embedded:** `Raspberry Pi 4` · `ESP32` · `Arduino` · `Arduino Mega` · `Radiolink CrossFlight` · `F500 Drone Frame`
 
 ---
 
@@ -28,9 +28,10 @@ I build at the intersection of **software engineering, embedded systems, IoT, an
 
 ### 🤖 Hardware, IoT & Robotics Builds
 
+- **Hand Gesture Controlled Car (Computer Vision, MediaPipe & ESP32)** — Built a wireless hand gesture-controlled robotic car using **MediaPipe** for real-time computer vision hand tracking and an **ESP32** microcontroller over Wi-Fi.
 - **Custom Quadcopter Drone** — Built with an **F500 frame**, **1045 propellers**, and a **Radiolink CrossFlight** flight controller.
 - **Centralized Control Center (Raspberry Pi 4)** — Fully functioning control center powered by **Raspberry Pi 4** to manage and control connected systems from one interface.
-- **Wi-Fi Controlled Car (ESP32)** — Wireless remote-controlled vehicle built around an **ESP32** microcontroller.
+- **Arcade Machine (Arduino Mega) – Club Battle 2026** — Contributed to building an interactive dual-player arcade cabinet powered by **Arduino Mega** for the IoT & Robotics Club showcase (2 November 2026).
 - **Autonomous Robotics Cars:**
   - *Obstacle Avoiding & Edge Detection Car*
   - *Line Following Robot Car*
