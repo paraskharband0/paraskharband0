@@ -21,6 +21,7 @@ I build at the intersection of **software engineering, computer vision, embedded
 
 ### 💻 Featured Software & Hackathon Work
 
+- **[Sentinex Identity](https://github.com/paraskharband0/sentinex-identity)** ([Live Demo](https://sentinex-identity-production.up.railway.app)) — Real-time, zero-video biometric KYC, identity registry, and anti-spoofing platform built with **React, TypeScript, MediaPipe, 2D FFT Web Workers, POS rPPG pulse estimation, ONNX Runtime Web, and Node.js/Fastify/WebSockets**. Features a 468-point 3D holographic face HUD, neural device-replay guard, Anti-Sybil duplicate-face/email blocker, pre-test face recognition, and salted scrypt cross-device login.
 - **[Smart Attendance Predictor](https://github.com/paraskharband0/smart-attendance-predictor)** — 1st-year B.Tech CSE team project built with 100% Python standard library (`http.server`, `sqlite3`, `json`, `csv`) and HTML/CSS/JavaScript. Developed the prediction engine for tracking 75% subject-wise attendance, calculating safe skips / recovery classes, and running "What-If" simulations.
 - **Smart India Hackathon (SIH) 2026 — SIH26151** — Worked on *Dark Web Threat Actor De-anonymization*.
 
