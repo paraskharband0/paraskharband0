@@ -29,7 +29,7 @@ I build at the intersection of **software engineering, computer vision, embedded
 ### 🤖 Hardware, IoT & Robotics Builds
 
 - **Hand Gesture Controlled Car (Computer Vision, MediaPipe & ESP32)** — Built a wireless hand gesture-controlled robotic car using **MediaPipe** for real-time computer vision hand tracking and an **ESP32** microcontroller over Wi-Fi.
-- **Custom Quadcopter Drone** — Built with an **F500 frame**, **1045 propellers**, and a **Radiolink CrossFlight** flight controller.
+- **Custom Quadcopter Drone** — Built with an **S500 frame**, **1045 propellers**, and a **Radiolink CrossFlight** flight controller.
 - **Centralized Control Center (Raspberry Pi 4)** — Fully functioning control center powered by **Raspberry Pi 4** to manage and control connected systems from one interface.
 - **Arcade Machine (Arduino Mega) – Club Battle 2026** — Contributed to building an interactive dual-player arcade cabinet powered by **Arduino Mega** for the IoT & Robotics Club showcase (2 November 2026).
 - **Autonomous Robotics Cars:**
